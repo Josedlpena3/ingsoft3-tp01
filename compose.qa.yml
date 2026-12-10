@@ -1,5 +1,5 @@
 # Entorno QA — lo levanta el pipeline, no una persona.
-#
+# precalentamos sistema 
 # name: es lo que aisla los dos entornos. Sin esta clave, Compose usa el nombre
 # de la carpeta como proyecto y el deploy de un entorno MATA los contenedores
 # del otro.
